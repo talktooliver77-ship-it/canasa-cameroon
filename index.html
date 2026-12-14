@@ -116,6 +116,50 @@ ul.tight li { margin:5px 0; color:#c3cff7; }
 </div></section>
 
 <section class="alt"><div class="wrap">
+<h2>Moments From Our <span class="gold">Conventions</span></h2>
+<p class="sub">Since our founding, CANASA speakers have gathered every year — one stage, one standard, one growing family. Relive the National Speakers Convention 2026 in Buea.</p>
+<style>
+.cs-wrap{max-width:1060px;margin:0 auto;position:relative;border-radius:12px;overflow:hidden;border:1px solid rgba(255,196,0,.35);background:#0d1740}
+.cs-slide{display:none;position:relative}
+.cs-slide img{width:100%;height:auto;display:block}
+.cs-slide.on{display:block}
+.cs-cap{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(5,10,35,.9));color:#fff;padding:36px 20px 14px;font-size:14.5px;text-align:left}
+.cs-cap b{color:#ffc400}
+.cs-btn{position:absolute;top:50%;transform:translateY(-50%);background:rgba(5,10,35,.55);color:#fff;border:1px solid rgba(255,196,0,.5);width:42px;height:42px;border-radius:50%;font-size:19px;cursor:pointer;z-index:3}
+.cs-prev{left:12px}.cs-next{right:12px}
+.cs-dots{text-align:center;margin-top:14px}
+.cs-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3a4670;margin:0 4px;cursor:pointer}
+.cs-dot.on{background:#ffc400}
+</style>
+<div class="cs-wrap" id="csWrap">
+<div class="cs-slide on"><img src="assets/convention-2026/convention-01.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea Shopping Mall, Mile 16, Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-02.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — “From Visibility to Credibility”</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-05.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-07.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-14.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-16.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-19.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-20.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-23.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-27.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-29.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<div class="cs-slide"><img src="assets/convention-2026/convention-30.jpg" alt="CANASA National Speakers Convention 2026, Buea"><div class="cs-cap"><b>National Speakers Convention 2026</b> · Buea — December 5, 2026</div></div>
+<button class="cs-btn cs-prev" onclick="csMove(-1)" aria-label="Previous photo">&#8249;</button>
+<button class="cs-btn cs-next" onclick="csMove(1)" aria-label="Next photo">&#8250;</button>
+</div>
+<div class="cs-dots" id="csDots"></div>
+<p style="margin-top:16px;">See the full story of the day — every talk and the complete gallery: <a href="the-world-spoke-to-buea.html">The World Spoke to Buea →</a></p>
+<script>
+var csI=0,csS=document.querySelectorAll('#csWrap .cs-slide'),csD=document.getElementById('csDots');
+for(var i=0;i<csS.length;i++){var d=document.createElement('span');d.className='cs-dot'+(i===0?' on':'');d.setAttribute('data-i',i);d.onclick=function(){csGo(parseInt(this.getAttribute('data-i')))};csD.appendChild(d)}
+function csGo(n){csS[csI].classList.remove('on');csD.children[csI].classList.remove('on');csI=(n+csS.length)%csS.length;csS[csI].classList.add('on');csD.children[csI].classList.add('on')}
+function csMove(m){csGo(csI+m);csRestart()}
+var csT=setInterval(function(){csGo(csI+1)},4500);
+function csRestart(){clearInterval(csT);csT=setInterval(function(){csGo(csI+1)},4500)}
+</script>
+</div></section>
+
+<section class="alt"><div class="wrap">
 <h2>Five Chapters, <span class="gold">One Voice</span></h2>
 <p class="sub">CANASA speaks through five regional chapters — each led by its own president and team.</p>
 <div class="cards">
@@ -126,6 +170,19 @@ ul.tight li { margin:5px 0; color:#c3cff7; }
 <div class="card"><h3>West</h3><p>Bafoussam and the West Region.</p></div>
 </div>
 <p style="margin-top:18px;"><a href="chapters.html">Meet the chapter leadership →</a></p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Bring CANASA to <span class="gold">Your Community</span></h2>
+<p class="sub">No chapter in your region yet? That is not a closed door — it is an invitation. CANASA grows when a speaker in a new community decides the standard should live there too.</p>
+<div class="cards">
+<div class="card"><div class="role">Step 1</div><h3>Gather Your Founding Team</h3><p>Find the speakers, trainers, coaches, MCs and communicators in your town or region who share the vision — a small founding team is enough to begin.</p></div>
+<div class="card"><div class="role">Step 2</div><h3>Contact the National Secretariat</h3><p>Write to the National Secretariat with your region, your founding team and your heart for the work. The Bureau will walk with you through the chartering process.</p></div>
+<div class="card"><div class="role">Step 3</div><h3>Launch Your Chapter</h3><p>With your charter granted, elect your chapter leadership, open membership, and hold your first chapter meeting — with the full backing of the national family.</p></div>
+</div>
+<p style="max-width:780px;">Chapters already serve the South West, North West, West, Centre and Littoral regions. The East, South, Adamawa, North and Far North — and Cameroonian diaspora communities abroad — are waiting for their founding teams. Yours could be next.</p>
+<a class="btn" href="contact.html">Start a Chapter — Contact the Secretariat</a>
+<a class="btn ghost" href="membership.html">Join CANASA Today</a>
 </div></section>
 
 <section><div class="wrap">
